@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>College Routine Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>College Routine Planner</h1>
+
+  <div class="form-section">
+    <input type="text" id="subject" placeholder="Subject" />
+    <input type="text" id="day" placeholder="Day (e.g., Monday)" />
+    <input type="time" id="start-time" />
+    <input type="time" id="end-time" />
+    <button id="add-btn">Add Class</button>
+  </div>
+
+  <div id="routine-container">
+    <h2>Your Routine</h2>
+    <ul id="routine-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
